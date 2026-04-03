@@ -1,0 +1,5 @@
+com\zorvyn\financedashboard\controller\DashboardControllerIntegrationTest.class
+com\zorvyn\financedashboard\AbstractIntegrationTest.class
+com\zorvyn\financedashboard\controller\AuthControllerIntegrationTest.class
+com\zorvyn\financedashboard\controller\FinancialRecordControllerIntegrationTest.class
+com\zorvyn\financedashboard\controller\UserControllerIntegrationTest.class
