@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: finance-dashboard-backend
+    runtime: docker
+    plan: free
+    autoDeploy: true
+    healthCheckPath: /v3/api-docs
+    envVars:
+      - key: SPRING_PROFILES_ACTIVE
+        value: dev
+      - key: SPRING_H2_CONSOLE_ENABLED
+        value: "false"
